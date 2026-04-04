@@ -27,5 +27,5 @@ This project implements DV-Hop based localization in wireless sensor networks.
 The DV-Hop algorithm provides an efficient range-free localization method.
 
 
-## Kek Result 
+## Key Result 
 ![Screenshot](https://github.com/prashantsingh2850/Analysis-Algorithm/blob/main/Screenshot%20748578435498094.png)
